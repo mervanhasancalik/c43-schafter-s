@@ -1,0 +1,22 @@
+[package]
+name = "c43-schafter-s"
+version = "1.14.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "c43_schafter_s"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pengvin-mod = { path = "vendor/pengvin-mod" }
+sha2 = "0.10"
+
+[dev-dependencies]
+libdeflater = "1"
+
+[profile.release]
+strip = "debuginfo"
+
+[workspace]

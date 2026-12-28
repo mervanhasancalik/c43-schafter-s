@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-28T00:00:00Z",
+  "mods": [
+    {
+      "id": "c43-schafter-s",
+      "name": "Mercedes-AMG C43 (Schafter S)",
+      "version": "1.14.0",
+      "author": "mervan",
+      "category": "Vehicles",
+      "summary": "Replaces the Schafter S with a Mercedes-AMG C43. Credit: original mod and car by Kagasaki.",
+      "description": "Replaces the Schafter S (spawn name schafters) with a Mercedes-AMG C43. PengVIn version by mervan. Credit: original mod and car by Kagasaki. Loaded in memory only: no game file is changed. Game version 1.0.2.1.",
+      "library": "libc43_schafter_s.so",
+      "notes": "Clashes with Real Car Logos while its marques_sedan.carpatch is active: see the README.",
+      "upstream": "https://github.com/mervanhasancalik/c43-schafter-s",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#12161f\"/><path d=\"M12 38l5-3 6-10h18l8 10 5 3v7H12z\" fill=\"#cfd6e0\"/><path d=\"M21 34l4-6h6v6zM34 28h6l5 6H34z\" fill=\"#12161f\"/><circle cx=\"21\" cy=\"45\" r=\"5\" fill=\"#3a4252\"/><circle cx=\"45\" cy=\"45\" r=\"5\" fill=\"#3a4252\"/></svg>",
+      "prebuilt": {
+        "repo": "mervanhasancalik/c43-schafter-s",
+        "tag": "v1.14.0",
+        "asset": "c43-schafter-s-v1.14.0-r3-linux-x86_64.tar.gz",
+        "sha256": "48e66c1262eaf4abd91a2b56811fc1917789e6f4af82d92ebfdcbc12907fdf00",
+        "size": 10252920
+      }
+    }
+  ]
+}

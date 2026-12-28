@@ -1,0 +1,7 @@
+name = "Mercedes-AMG C43 (Schafter S)"
+version = "1.14.0"
+author = "mervan"
+description = "Replaces the Schafter S with a Mercedes-AMG C43. Credit: original mod and car by Kagasaki. Loaded in memory only: no game file is changed."
+library = "libc43_schafter_s.so"
+enabled = false
+abi = "1.6"

@@ -1,0 +1,7 @@
+Third-party notices
+
+loader\VODKA-CarPacks.dll: VODKA-CarPacks 1.0.0 by weedude12, github.com/weedude12/vodka-carpacks,
+GPL-3.0-or-later. Built from the unmodified source in loader\carpacks.c. License text: loader\LICENSE.
+Pack format and matching from VIda LARP by Zelbrad, github.com/Zelbrad/VIda-R34.
+
+Base 3D model: Mercedes-Benz C-Class W206 (2022), published on Sketchfab.
